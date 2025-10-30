@@ -1,5 +1,5 @@
 {
-  "name": "better-qdrant-mcp-server",
+  "name": "@iflow-mcp/better-qdrant-mcp-server",
   "version": "0.1.1",
   "description": "MCP server for enhanced Qdrant vector database functionality",
   "type": "module",
